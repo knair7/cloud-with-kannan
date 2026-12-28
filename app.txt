@@ -1,2 +1,3 @@
 Initailze repo
 Improve header
+Add footer to applciation
