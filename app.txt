@@ -1,3 +1,4 @@
 Initailze repo
 Improve header
 Add footer to applciation
+Added a Serach functionaliyy
